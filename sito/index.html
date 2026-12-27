@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L'identità digitale</title>
+<meta name="description" content="Una presentazione su cittadinanza digitale, sicurezza informatica, crittografia, identità digitale e SPID.">
+<meta name="theme-color" content="#17133f">
+<meta property="og:title" content="L'identità digitale">
+<meta property="og:description" content="Una presentazione su cittadinanza digitale, sicurezza informatica, crittografia, identità digitale e SPID.">
+<meta property="og:type" content="website">
+<link rel="icon" href="icona.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stile.css">
+<script>document.documentElement.className=innerHeight<480?'js':'js deck'</script>
+</head>
+<body data-tinta="a">
+<canvas id="tela" aria-hidden="true"></canvas>
+
+<header class="barra" id="barra">
+  <nav id="nav" aria-label="Capitoli">
+    <a href="#cittadino" data-c="cittadino">Cittadino</a><a href="#diritti" data-c="diritti">Diritti</a><a href="#notizie" data-c="notizie">Notizie</a><a href="#difese" data-c="difese">Difese</a><a href="#proprieta" data-c="proprieta">Sicurezza</a><a href="#crittografia" data-c="crittografia">Crittografia</a><a href="#identita" data-c="identita">Identità</a><a href="#spid" data-c="spid">SPID</a><a href="#esame" data-c="esame">Domande</a>
+  </nav>
+  <button id="indice" aria-expanded="false" aria-controls="nav">Indice</button>
+</header>
+
+<div id="pista" aria-hidden="true"></div>
+<main>
+  <!-- Copertina -->
+  <section class="slide copertina" id="inizio" data-cap="inizio" data-tinta="a" data-scena="copertina">
+    <div class="testo"><h1>Dimostra di essere&nbsp;tu.</h1>
+      <p>Questa presentazione spiega la cittadinanza digitale, la sicurezza informatica, la crittografia, l'identità digitale e SPID. Alla fine di ogni capitolo la tua carta d'identità si completa con un nuovo elemento.</p>
+      <div class="intesta"><label for="nome">Come ti chiami?</label><input id="nome" autocomplete="off" maxlength="26" placeholder="Nome e cognome" spellcheck="false"><small>Il nome compare sulla carta. Puoi anche lasciare il campo vuoto.</small></div>
+      <p class="invito"><i aria-hidden="true"></i>Scorri per andare avanti</p>
+    </div>
+    <div class="vista"><canvas class="fondale" aria-hidden="true"></canvas><div class="posto-carta"><canvas id="carta-tua" role="img" aria-label="Esempio di carta d'identità digitale con fotografia, firma, timbro, ologramma, chip e codice a lettura ottica."></canvas></div></div>
+  </section>
+
+  <!-- Cittadino -->
+  <section class="slide apre" id="cittadino" data-cap="cittadino" data-tinta="b" data-scena="rosone">
+    <div class="testo"><h2>Il cittadino digitale</h2>
+    <div class="racconto">
+      <p class="passo">Oggi si studia, si fanno acquisti, si parla con gli altri e si firmano documenti anche online. Essere cittadini digitali significa saper fare queste cose in modo consapevole, sicuro e rispettoso degli altri. Per riuscirci servono quattro capacità.</p>
+    </div></div>
+    <div class="vista" aria-hidden="true"><canvas data-forma="0" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide sx" id="capacita" data-cap="cittadino" data-tinta="b" data-scena="capacita">
+    <div class="testo"><h2>Le quattro capacità</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Usare la Rete in modo critico</h3><div><p>Quando leggiamo qualcosa su Internet o su un altro mezzo di comunicazione, dovremmo chiederci chi l'ha scritto, per quale motivo e se è affidabile. Usare la Rete in modo critico significa non dare per vero tutto quello che si trova.</p></div></li>
+      <li class="passo"><h3>Esprimersi con gli strumenti digitali</h3><div><p>Gli strumenti digitali servono anche per creare. Con un video, un blog o un progetto possiamo mostrare chi siamo e che cosa sappiamo fare. Il cittadino digitale li usa in autonomia e sceglie quelli più adatti ai propri bisogni.</p></div></li>
+      <li class="passo"><h3>Proteggersi dai pericoli</h3><div><p>In Rete si possono incontrare diversi pericoli. Il plagio avviene quando qualcuno presenta come suo il lavoro di un altro. La truffa serve a ottenere soldi o dati personali. L'adescamento avviene quando un adulto cerca di conquistare la fiducia di un minore per approfittarsene.</p></div></li>
+      <li class="passo"><h3>Rispettare le regole</h3><div><p>Anche online esistono delle regole. Bisogna rispettare la privacy, per esempio evitando di diffondere i dati di altre persone. Bisogna rispettare anche il diritto d'autore, perché testi, foto e musica appartengono a chi li ha creati.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="ante"><div class="anta"><canvas aria-hidden="true"></canvas><b>Critico</b></div><div class="anta"><canvas aria-hidden="true"></canvas><b>Autonomo</b></div><div class="anta"><canvas aria-hidden="true"></canvas><b>Protetto</b></div><div class="anta"><canvas aria-hidden="true"></canvas><b>Corretto</b></div></div></div>
+  </section>
+  <section class="slide dx" id="nativi" data-cap="cittadino" data-tinta="b" data-scena="incisione">
+    <div class="testo"><h2>I nativi digitali</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Chi sono</h3><div><p>Si chiamano nativi digitali le persone nate quando computer, telefoni e Internet erano già diffusi. Hanno usato questi strumenti fin da piccole, in modo naturale. Per loro imparare a usare il tablet è stata una tappa della crescita, proprio come imparare a usare il cucchiaio.</p></div></li>
+      <li class="passo"><h3>Come usano la tecnologia</h3><div><p>Per i nativi digitali la tecnologia è uno strumento di tutti i giorni, come la penna, il diario o il quaderno. Per questo comunicano e imparano con tempi e modi diversi rispetto al passato, quando questi strumenti non facevano parte della vita quotidiana.</p></div></li>
+      <li class="passo"><h3>Perché serve comunque la formazione</h3><div><p>Essere nati nell'epoca digitale non significa essere già competenti. Una persona può essere molto veloce con il telefono e non saper riconoscere una truffa o una notizia falsa. Le competenze digitali si imparano con la formazione, a qualsiasi età.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><canvas data-giri="cucchiaio tablet|penna quaderno tablet|tocco" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide sx carta" id="cittadino-carta" data-cap="cittadino" data-tinta="b" data-scena="carta" data-el="foto">
+    <div class="testo"><h2>Da ricordare</h2>
+    <div class="passo"><ul class="punti"><li>Un cittadino digitale usa la Rete in modo critico, autonomo, sicuro e corretto.</li><li>Chi è nato con la tecnologia non è automaticamente competente.</li><li>Le competenze digitali si imparano con la formazione.</li></ul></div></div>
+    <div class="vista"><div class="posto-carta"></div></div>
+  </section>
+
+  <!-- Diritti -->
+  <section class="slide apre centro" id="diritti" data-cap="diritti" data-tinta="c" data-scena="rosone">
+    <div class="testo"><h2>Diritti e doveri in Rete</h2>
+    <div class="racconto">
+      <p class="passo">Chi usa la Rete ha dei diritti e dei doveri, proprio come nella vita di tutti i giorni. Le due cose sono collegate, perché i diritti di una persona sono garantiti solo se gli altri li rispettano.</p>
+    </div></div>
+    <div class="vista" aria-hidden="true"><canvas data-forma="1" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide sx" id="i-tuoi-diritti" data-cap="diritti" data-tinta="c" data-scena="patto" data-lato="d">
+    <div class="testo"><h2>I diritti</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Il diritto alla privacy</h3><div><p>Ognuno può decidere quali informazioni personali condividere e con chi. Le foto, il numero di telefono e la posizione sono dati personali, e restano tali anche quando li inseriamo in un'applicazione.</p></div></li>
+      <li class="passo"><h3>La libertà di espressione</h3><div><p>Ognuno può esprimere le proprie opinioni. Grazie alla Rete tutti possono farsi leggere da molte persone, mentre un tempo potevano farlo quasi solo i giornali e le televisioni. Questa libertà ha però un limite, perché non si può usare per offendere o danneggiare gli altri.</p></div></li>
+      <li class="passo"><h3>La tutela della persona</h3><div><p>Ogni persona ha diritto al rispetto e alla sicurezza anche online. Insulti, minacce e persecuzioni restano fatti gravi anche quando avvengono attraverso uno schermo.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="patto giusto"><div class="mazzo"></div></div></div>
+  </section>
+  <section class="slide dx" id="i-tuoi-doveri" data-cap="diritti" data-tinta="c" data-scena="patto" data-lato="o">
+    <div class="testo"><h2>I doveri</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Rispettare la privacy degli altri</h3><div><p>Prima di pubblicare la foto, il numero di telefono o i messaggi privati di un'altra persona bisogna chiederle il permesso. Un contenuto messo online può essere copiato e condiviso da chiunque, quindi è molto difficile eliminarlo del tutto.</p></div></li>
+      <li class="passo"><h3>Rispettare la proprietà degli altri</h3><div><p>Testi, musica, immagini e programmi sono protetti dal diritto d'autore. Anche se si trovano facilmente online, non sempre si possono usare liberamente. Bisogna controllare la licenza, chiedere il permesso quando serve e citare l'autore.</p></div></li>
+      <li class="passo"><h3>Rispettare la netiquette</h3><div><p>La netiquette è l'insieme delle regole di buona educazione in Rete. Queste regole cambiano a seconda del contesto. Scrivere in una chat tra amici, per esempio, è diverso dal mandare un'email a un insegnante o dal partecipare a un forum.</p></div></li>
+      <li class="passo"><h3>Diritti e doveri sono collegati</h3><div><p>La privacy compare sia tra i diritti sia tra i doveri. La propria privacy è un diritto, mentre quella degli altri è un dovere da rispettare. Lo stesso vale per gli altri punti, perché ogni diritto funziona solo se tutti fanno la loro parte.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="patto giusto"><div class="mazzo"></div></div></div>
+  </section>
+  <section class="slide sx carta" id="diritti-carta" data-cap="diritti" data-tinta="c" data-scena="carta" data-el="firma">
+    <div class="testo"><h2>Da ricordare</h2>
+    <div class="passo"><ul class="punti"><li>In Rete abbiamo diritto alla privacy, alla libertà di espressione e alla tutela della persona.</li><li>Dobbiamo rispettare la privacy degli altri, il diritto d'autore e la netiquette.</li><li>I diritti di ognuno dipendono dal rispetto degli altri.</li></ul></div></div>
+    <div class="vista"><div class="posto-carta"></div></div>
+  </section>
+
+  <!-- Notizie -->
+  <section class="slide apre destra" id="notizie" data-cap="notizie" data-tinta="d" data-scena="rosone">
+    <div class="testo"><h2>Valutare le notizie online</h2>
+    <div class="racconto">
+      <p class="passo">In Rete è facile pubblicare informazioni false, anche di proposito. Spesso nessuno le controlla prima che arrivino ai lettori. Per questo è importante imparare a valutare da soli quello che si legge.</p>
+    </div></div>
+    <div class="vista" aria-hidden="true"><canvas data-forma="2" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide larga" id="controllo" data-cap="notizie" data-tinta="d" data-scena="filtro">
+    <div class="testo"><h2>Chi controlla le notizie</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Nei media tradizionali</h3><div><p>I contenuti di giornali, radio e televisione sono prodotti da professionisti qualificati. Di solito la redazione controlla una notizia prima di pubblicarla. Gli errori sono possibili, ma c'è qualcuno che verifica.</p></div></li>
+      <li class="passo"><h3>Sui social</h3><div><p>Sui social chiunque può scrivere qualsiasi cosa e raggiungere in poco tempo migliaia di persone. Di solito nessuno controlla il contenuto prima della pubblicazione.</p></div></li>
+      <li class="passo"><h3>Perché è difficile distinguerle</h3><div><p>Senza un controllo, le notizie vere e quelle false hanno lo stesso aspetto. Il post di un esperto e quello di chi si inventa una notizia si presentano nello stesso modo, quindi sembrano credibili tutti e due.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><canvas aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide dx" id="obiettivi" data-cap="notizie" data-tinta="d" data-scena="post">
+    <div class="testo"><h2>Perché si diffondono notizie false</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Per diffondere malware</h3><div><p>Alcune notizie false servono a installare un programma dannoso sul dispositivo di chi legge. Il titolo attira l'attenzione e invita a premere su un link o a concedere un permesso. In questo modo si dà accesso ai propri dati senza rendersene conto.</p></div></li>
+      <li class="passo"><h3>Per guadagnare con la pubblicità</h3><div><p>Chi gestisce una pagina può guadagnare grazie agli annunci pubblicitari. Più visite riceve la pagina, più aumenta il guadagno. Un titolo falso ma curioso serve proprio ad attirare molte visite.</p></div></li>
+      <li class="passo"><h3>Per un interesse personale</h3><div><p>A volte chi scrive vuole danneggiare una persona che conosce, per esempio un vicino o un collega con cui ha litigato. In questo caso la notizia falsa è un modo per vendicarsi.</p></div></li>
+      <li class="passo"><h3>Per un interesse ideologico</h3><div><p>Una notizia falsa può servire a sostenere un'idea politica o a screditare chi la pensa in modo diverso. Spesso questi messaggi cercano di far arrabbiare chi legge, perché chi è arrabbiato tende a condividere senza controllare.</p></div></li>
+      <li class="passo"><h3>Per un interesse economico</h3><div><p>Una notizia falsa può servire a vendere un prodotto o a danneggiare un'azienda concorrente. Per esempio, una pagina può presentare come studio indipendente una ricerca pagata da chi vende il prodotto.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="tel giusto"><div class="tel-cima"><span>Per te</span><span class="n-conta"></span></div><div class="post3d"><article class="post faccia"></article><article class="post rovescio"></article></div></div></div>
+  </section>
+  <section class="slide sx" id="domande" data-cap="notizie" data-tinta="d" data-scena="lente">
+    <div class="testo"><h2>Come valutare una notizia</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Chi l'ha scritta?</h3><div><p>Per prima cosa conviene cercare il nome dell'autore. Un giornalista o un esperto che si firma è di solito più affidabile di un profilo anonimo creato da pochi giorni.</p></div></li>
+      <li class="passo"><h3>Chi la pubblica ha un interesse?</h3><div><p>Bisogna chiedersi se chi pubblica la notizia può ottenere un vantaggio personale, politico o economico. In questo caso la notizia non è per forza falsa, ma è meglio verificarla con più attenzione.</p></div></li>
+      <li class="passo"><h3>Che cosa mi chiede di fare?</h3><div><p>Se la pagina insiste per farti premere un link, scaricare un programma o concedere un permesso, è meglio fermarsi. La notizia potrebbe essere solo un modo per convincerti a farlo.</p></div></li>
+      <li class="passo"><h3>Quali sono le fonti?</h3><div><p>È utile controllare se la notizia indica le fonti e se compare anche su altri siti affidabili. Se la riporta una sola pagina, senza nomi e senza documenti, probabilmente non è stata verificata.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="tel giusto"><div class="tel-cima"><span>Per te</span><span class="n-conta"></span></div><div class="post3d"><article class="post faccia"></article><article class="post rovescio"></article></div><div class="lente"></div></div></div>
+  </section>
+  <section class="slide sx carta" id="notizie-carta" data-cap="notizie" data-tinta="d" data-scena="carta" data-el="filigrana">
+    <div class="testo"><h2>Da ricordare</h2>
+    <div class="passo"><ul class="punti"><li>Sui social di solito nessuno controlla le notizie prima della pubblicazione.</li><li>Le notizie false hanno uno scopo, come diffondere malware, guadagnare o influenzare le persone.</li><li>Prima di credere a una notizia conviene controllare l'autore e le fonti.</li></ul></div></div>
+    <div class="vista"><div class="posto-carta"></div></div>
+  </section>
+
+  <!-- Difese -->
+  <section class="slide apre centro notte" id="difese" data-cap="difese" data-tinta="n" data-scena="rosone">
+    <div class="testo"><h2>Proteggersi dalle minacce</h2>
+    <div class="racconto">
+      <p class="passo">Quando usiamo un computer o un telefono collegato a Internet possiamo incontrare programmi dannosi e tentativi di truffa. In questo capitolo vediamo prima gli strumenti che ci proteggono e poi le minacce più comuni.</p>
+    </div></div>
+    <div class="vista" aria-hidden="true"><canvas data-forma="3" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide larga notte" id="firewall" data-cap="difese" data-tinta="n" data-scena="muro">
+    <div class="testo"><h2>Il firewall</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Che cos'è</h3><div><p>Il firewall è un sistema di protezione che si mette tra la rete pubblica, cioè Internet, e una rete privata, per esempio quella di un'azienda. Controlla i dati che passano e blocca gli accessi non autorizzati.</p></div></li>
+      <li class="passo"><h3>Hardware o software</h3><div><p>Un firewall può essere un apparecchio collegato alla rete oppure un programma installato sul computer. In entrambi i casi il suo compito è controllare i dati che entrano e quelli che escono.</p></div></li>
+      <li class="passo"><h3>Che cosa succede se è spento</h3><div><p>Senza firewall anche chi non è autorizzato può provare a entrare nella rete privata. Nell'animazione la rete diventa arancione quando il firewall viene spento. Il firewall non blocca tutte le minacce, ma ne ferma molte.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><canvas aria-hidden="true"></canvas><p class="etichette"><span>Internet<i>, rete pubblica</i></span><span>Rete privata</span></p></div>
+  </section>
+  <section class="slide sx notte" id="protezioni" data-cap="difese" data-tinta="n" data-scena="incisione">
+    <div class="testo"><h2>Altri modi per proteggersi</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Antivirus</h3><div><p>L'antivirus è un programma che cerca il software dannoso sul dispositivo e lo blocca. Va tenuto aggiornato, perché compaiono sempre nuove minacce e un antivirus vecchio potrebbe non riconoscerle.</p></div></li>
+      <li class="passo"><h3>Backup</h3><div><p>Il backup è una copia dei dati conservata in un altro posto, per esempio su un disco esterno. Se il computer si rompe, viene rubato o viene attaccato da un virus, i dati si possono recuperare dalla copia.</p></div></li>
+      <li class="passo"><h3>Password</h3><div><p>La password impedisce agli altri di entrare nei nostri account. Deve essere difficile da indovinare e diversa per ogni servizio. Se si usa sempre la stessa, chi la scopre può entrare in tutti gli account.</p></div></li>
+      <li class="passo"><h3>Comportamento responsabile</h3><div><p>Gli strumenti di protezione servono a poco se chi usa il computer non fa attenzione. È importante navigare con prudenza, non aprire allegati sospetti e non premere su link di cui non si è sicuri.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><canvas data-giri="scudo|copie|lucchetto|topo" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide dx notte" id="malware" data-cap="difese" data-tinta="n" data-scena="malware">
+    <div class="testo"><h2>I malware</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Che cosa sono</h3><div><p>Malware significa software dannoso, cioè un programma creato per fare danni. Può arrivare da una chiavetta USB, da un allegato email o da un difetto del sistema operativo. Può rallentare il computer, provocare malfunzionamenti o rubare dati.</p></div></li>
+      <li class="passo"><h3>Virus</h3><div><p>Il virus si inserisce nel codice di un programma e si copia da solo. Per diffondersi ha bisogno del programma che ha infettato. Quando quel programma viene usato, il virus si attiva e può infettarne altri.</p></div></li>
+      <li class="passo"><h3>Trojan, o cavallo di Troia</h3><div><p>Il trojan sembra un programma utile, quindi è l'utente stesso ad avviarlo. Una volta aperto, può dare a un estraneo il controllo del computer. Di solito non si copia da un computer all'altro come fanno i virus.</p></div></li>
+      <li class="passo"><h3>Worm</h3><div><p>Il worm si diffonde da solo e molto velocemente, senza bisogno di un altro programma. Passa attraverso chiavette USB, email e difetti del sistema operativo. Rallenta i computer e le reti e può inviare dati all'esterno.</p></div></li>
+      <li class="passo"><h3>Spyware</h3><div><p>Lo spyware spia quello che l'utente fa sul computer e su Internet. Raccoglie informazioni di nascosto, per esempio i siti visitati o i tasti premuti, e le invia a un'altra persona.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><canvas aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide sx notte" id="phishing" data-cap="difese" data-tinta="n" data-scena="esca">
+    <div class="testo"><h2>Il phishing</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Che cos'è</h3><div><p>Il phishing è una truffa, non un virus. Il truffatore crea una copia identica di un sito, per esempio quello di una banca, e cerca di convincere le persone a inserire i propri dati. Poi usa quei dati per i suoi scopi.</p></div></li>
+      <li class="passo"><h3>Come arriva</h3><div><p>Di solito il phishing arriva con un'email, e in questo caso si parla di phishing mail. Il messaggio sembra una comunicazione ufficiale della banca o delle poste e contiene un link che porta al sito falso.</p></div></li>
+      <li class="passo"><h3>Che fine fanno i dati</h3><div><p>Il sito falso è molto simile a quello vero, quindi l'utente inserisce il nome utente e la password come fa di solito. I dati però arrivano al truffatore, che può usarli per entrare nell'account.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="esca giusto"><div class="fin vera"><p>https://www.roccavecchia.example</p><b>Banca Rocca Vecchia</b><span></span><span></span><em>Accedi</em></div><div class="fin copia"><p>http://rocca-vecchia.example</p><b>Banca Rocca Vecchia</b><span class="e-u"></span><span class="e-p"></span><em>Accedi</em></div><div class="fin posta"><b>Avviso importante</b><i>Gentile utente, il suo conto sarà sospeso. Confermi subito i suoi dati.</i><em>Clicca qui</em></div><div class="ladro"><b>Il truffatore riceve</b><span></span></div><svg class="freccia" viewBox="0 0 30 40" aria-hidden="true"><path d="M3 2v29l7-6 5 12 6-3-5-11h10Z" fill="#fff" stroke="#0b0626" stroke-width="2.4" stroke-linejoin="round"/></svg></div></div>
+  </section>
+  <section class="slide dx notte" id="regole" data-cap="difese" data-tinta="n" data-scena="lampada">
+    <div class="testo"><h2>Come riconoscere il phishing</h2>
+    <ol class="lista">
+      <li class="passo"><h3>L'oggetto è generico</h3><div><p>Le email vere hanno di solito un oggetto preciso, per esempio il numero di una pratica o il nome di un servizio. Un oggetto come «Avviso» o «Importante» potrebbe andare bene per chiunque, quindi è meglio fare attenzione.</p></div></li>
+      <li class="passo"><h3>Il saluto è generico</h3><div><p>La banca conosce il nome dei suoi clienti. Un messaggio che inizia con «Gentile utente» o «Caro cliente» potrebbe essere stato inviato uguale a migliaia di persone.</p></div></li>
+      <li class="passo"><h3>Viene chiesta la password</h3><div><p>Banche, poste e aziende serie non chiedono mai la password per email. Se un messaggio la chiede, si tratta quasi certamente di una truffa.</p></div></li>
+      <li class="passo"><h3>Ci sono errori</h3><div><p>Molte email di phishing sono scritte con un traduttore automatico. Per questo possono contenere errori di grammatica, parole sbagliate o frasi poco naturali.</p></div></li>
+      <li class="passo"><h3>L'indirizzo non usa HTTPS</h3><div><p>I siti di banche, aziende e poste usano il protocollo HTTPS, che protegge i dati con la crittografia. Se l'indirizzo inizia con http, senza la s finale, è meglio non inserire nessun dato.</p></div></li>
+      <li class="passo"><h3>C'è un link da premere</h3><div><p>È meglio non premere i link ricevuti per email se non si è sicuri di chi li manda. La scelta più prudente è aprire il browser e scrivere a mano l'indirizzo del sito.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="lettera giusto"><div class="mail"><p class="mail-cima"><b>Da:</b> Banca Rocca Vecchia<br><b>Oggetto:</b> <span class="ind">Avviso</span></p><p><span class="ind">Gentile utente,</span></p><p>il suo conto <span class="ind" data-o="3">sarà sospendato per motivo di sicurezza</span> entro 24 ore.</p><p>Per evitare il blocco, <span class="ind" data-o="2">ci invii la sua password</span> oppure la confermi a questo indirizzo</p><p><span class="ind" data-o="4">http://rocca-vecchia.example/accesso</span></p><p><span class="ind tasto" data-o="5">Clicca qui per accedere</span></p><p>Cordiali saluti,<br>il servizio clienti</p></div><div class="raggio"></div></div></div>
+  </section>
+  <section class="slide sx notte" id="lucchetto" data-cap="difese" data-tinta="n" data-scena="incisione">
+    <div class="testo"><h2>Che cosa garantisce HTTPS</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Protegge i dati durante il viaggio</h3><div><p>Quando un sito usa HTTPS, i dati che inviamo sono cifrati, quindi chi li intercetta non riesce a leggerli. HTTPS però non garantisce che il sito sia onesto. Anche un sito creato per una truffa può usarlo.</p></div></li>
+      <li class="passo"><h3>Come comportarsi</h3><div><p>Controllare che ci sia HTTPS è utile, ma da solo non basta. Se arriva un messaggio della banca, conviene entrare nel sito scrivendo l'indirizzo a mano e verificare lì se c'è davvero una comunicazione.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><canvas data-giri="lucchetto|topo" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide sx carta notte" id="difese-carta" data-cap="difese" data-tinta="n" data-scena="carta" data-el="timbro">
+    <div class="testo"><h2>Da ricordare</h2>
+    <div class="passo"><ul class="punti"><li>Firewall, antivirus, backup e password proteggono i dispositivi e i dati.</li><li>I malware più comuni sono virus, trojan, worm e spyware.</li><li>Il phishing è una truffa che cerca di ottenere i dati direttamente dall'utente.</li></ul></div></div>
+    <div class="vista"><div class="posto-carta"></div></div>
+  </section>
+
+  <!-- Sicurezza -->
+  <section class="slide apre" id="proprieta" data-cap="proprieta" data-tinta="e" data-scena="rosone">
+    <div class="testo"><h2>Quando un sistema è sicuro</h2>
+    <div class="racconto">
+      <p class="passo">Un sistema informatico è sicuro quando protegge le informazioni che contiene e garantisce cinque proprietà. Nella prossima slide ogni filo rappresenta una di queste proprietà e si spezza quando la proprietà viene violata.</p>
+    </div></div>
+    <div class="vista" aria-hidden="true"><canvas data-forma="4" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide sx" id="pilastri" data-cap="proprieta" data-tinta="e" data-scena="corde">
+    <div class="testo"><h2>Le cinque proprietà</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Disponibilità</h3><div><p>I dati devono essere sempre accessibili alle persone autorizzate. Questa proprietà si chiama anche affidabilità. <span class="viola">Viene violata, per esempio, quando un guasto o un attacco blocca il servizio e nessuno riesce più a usarlo.</span></p></div></li>
+      <li class="passo"><h3>Integrità</h3><div><p>I dati non devono essere modificati o cancellati da chi non è autorizzato. <span class="viola">Viene violata quando qualcuno cambia o elimina un file senza permesso, anche se lo fa per errore.</span></p></div></li>
+      <li class="passo"><h3>Riservatezza</h3><div><p>I dati devono essere letti solo dalle persone a cui sono destinati. Questa proprietà si chiama anche confidenzialità. <span class="viola">Viene violata quando qualcuno intercetta una comunicazione o entra in un server senza permesso.</span></p></div></li>
+      <li class="passo"><h3>Autenticità</h3><div><p>Bisogna essere certi di chi ha inviato un messaggio, di chi lo riceve e del suo contenuto. <span class="viola">Viene violata quando un pirata informatico invia un'email fingendo di essere una persona che il destinatario conosce.</span></p></div></li>
+      <li class="passo"><h3>Non ripudio</h3><div><p>Chi invia un messaggio non deve poter negare di averlo inviato. Chi lo riceve non deve poter negare di averlo ricevuto. <span class="viola">Viene violato, per esempio, quando si usa una firma falsa o un'email falsa.</span></p></div></li>
+      <li class="passo"><h3>Servono tutte e cinque</h3><div><p>Un sistema è sicuro solo se tutte e cinque le proprietà sono garantite. Per esempio, un archivio può essere molto riservato, ma se è sempre fuori servizio nessuno può usarlo.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><ul class="cavi" aria-hidden="true"><li>Disponibilità</li><li>Integrità</li><li>Riservatezza</li><li>Autenticità</li><li>Non ripudio</li></ul><canvas aria-hidden="true"></canvas><p class="stato-sis" aria-hidden="true">Sistema sicuro</p></div>
+  </section>
+  <section class="slide sx carta" id="proprieta-carta" data-cap="proprieta" data-tinta="e" data-scena="carta" data-el="arabesco">
+    <div class="testo"><h2>Da ricordare</h2>
+    <div class="passo"><ul class="punti"><li>Un sistema sicuro garantisce disponibilità, integrità, riservatezza, autenticità e non ripudio.</li><li>Una violazione può essere volontaria oppure avvenire per errore.</li><li>Se manca anche una sola proprietà, il sistema non è sicuro.</li></ul></div></div>
+    <div class="vista"><div class="posto-carta"></div></div>
+  </section>
+
+  <!-- Crittografia -->
+  <section class="slide apre destra" id="crittografia" data-cap="crittografia" data-tinta="f" data-scena="rosone">
+    <div class="testo"><h2>Comunicare in modo sicuro</h2>
+    <div class="racconto">
+      <p class="passo">Quando inviamo un messaggio, un documento o un file, i dati passano attraverso la Rete, che non è un canale sicuro. Lungo il percorso qualcuno potrebbe intercettarli. Vediamo quali sono le quattro minacce principali.</p>
+    </div></div>
+    <div class="vista" aria-hidden="true"><canvas data-forma="5" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide larga" id="minacce" data-cap="crittografia" data-tinta="f" data-scena="minacce">
+    <div class="testo"><h2>Le quattro minacce</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Il messaggio viene letto</h3><div><p>Giulia invia un messaggio a Luca. Davide lo intercetta, lo legge e poi lo lascia arrivare a destinazione. Il messaggio non è cambiato, quindi Giulia e Luca non si accorgono di niente.</p></div></li>
+      <li class="passo"><h3>Il messaggio viene modificato</h3><div><p>Giulia invia un documento a Luca. Davide lo intercetta, lo modifica e lo invia a Luca, che crede di aver ricevuto il documento originale.</p></div></li>
+      <li class="passo"><h3>Qualcuno usa un falso nome</h3><div><p>Davide scrive a Luca e si presenta come Giulia. Luca pensa che il messaggio sia di Giulia, che in realtà non ha inviato niente.</p></div></li>
+      <li class="passo"><h3>Il messaggio viene ripudiato</h3><div><p>Ripudiare un messaggio significa negare di averlo inviato o ricevuto. Giulia può dire di non aver mai scritto a Luca, oppure Luca può dire di non aver ricevuto niente. Senza una prova non si può sapere chi ha ragione.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="linea giusto"><div class="tel"><div class="tel-cima"><span>Telefono di Giulia</span></div><div class="chat"></div></div><div class="spia"><div class="spia-cima">Computer di Davide</div><div class="log"></div></div><div class="tel"><div class="tel-cima"><span>Telefono di Luca</span></div><div class="chat"></div></div><div class="pacco"><svg viewBox="0 0 58 42"><rect x="2" y="2" width="54" height="38" rx="6" fill="#fff" stroke="#17133f" stroke-width="2.5"/><path d="M4 6l25 18L54 6" fill="none" stroke="#17133f" stroke-width="2.5"/></svg></div></div></div>
+  </section>
+  <section class="slide dx" id="requisiti" data-cap="crittografia" data-tinta="f" data-scena="requisiti">
+    <div class="testo"><h2>Che cosa bisogna garantire</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Confidenzialità</h3><div><p>Solo il destinatario deve poter leggere il messaggio. Anche se qualcuno lo intercetta, non deve riuscire a capirne il contenuto.</p></div></li>
+      <li class="passo"><h3>Integrità</h3><div><p>Il messaggio deve arrivare uguale a come è partito. Se qualcuno lo modifica lungo il percorso, il destinatario deve potersene accorgere.</p></div></li>
+      <li class="passo"><h3>Autenticità</h3><div><p>Il destinatario deve essere sicuro di chi ha scritto il messaggio. Il nome del mittente da solo non basta, perché può essere falsificato.</p></div></li>
+      <li class="passo"><h3>Non ripudio</h3><div><p>Chi ha inviato un messaggio e chi lo ha ricevuto non devono poterlo negare. Questa garanzia è importante, per esempio, per un contratto o per una domanda ufficiale.</p></div></li>
+      <li class="passo"><h3>Come si ottengono</h3><div><p>Per ottenere queste garanzie si usano la <b>crittografia</b>, che rende il messaggio illeggibile agli estranei, e la <b>firma digitale</b>, che permette di sapere chi lo ha scritto.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><canvas aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide sx" id="cifrare" data-cap="crittografia" data-tinta="f" data-scena="tubo">
+    <div class="testo"><h2>Che cos'è la crittografia</h2>
+    <ol class="lista">
+      <li class="passo"><h3>A che cosa serve</h3><div><p>La crittografia è la parte della matematica che studia come trasformare un messaggio in modo che possano leggerlo solo il mittente e il destinatario. Tutti gli altri vedono una serie di caratteri senza senso.</p></div></li>
+      <li class="passo"><h3>Cifrare e decifrare</h3><div><p><b>Cifrare</b> significa rendere illeggibile un messaggio prima di inviarlo. <b>Decifrare</b> significa riportarlo al testo originale quando arriva. Si usano anche le parole criptare e decriptare, oppure crittografare e decrittografare.</p></div></li>
+      <li class="passo"><h3>Le due tecniche</h3><div><p>Per cifrare e decifrare serve una chiave. Nella crittografia <b>simmetrica</b>, detta anche a chiave privata, si usa la stessa chiave per entrambe le operazioni. Nella crittografia <b>asimmetrica</b>, detta anche a chiave pubblica, si usano due chiavi diverse, una pubblica e una privata.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="tubo giusto"><p>Mittente</p><div class="velo-t"></div><div class="valvola"><svg viewBox="0 0 250 92"></svg><b>cifrare</b></div><p>In viaggio sulla Rete</p><div class="velo-t rumore"></div><div class="valvola"><svg viewBox="0 0 250 92"></svg><b>decifrare</b></div><p>Destinatario</p><div class="velo-t"></div></div></div>
+  </section>
+  <section class="slide dx" id="simmetrica" data-cap="crittografia" data-tinta="f" data-scena="disco">
+    <div class="testo"><h2>La crittografia simmetrica</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Una sola chiave</h3><div><p>Il mittente e il destinatario usano la stessa chiave, sia per cifrare sia per decifrare. La chiave deve restare segreta, perché chi la conosce può leggere tutti i messaggi.</p></div></li>
+      <li class="passo"><h3>Il Codice di Cesare</h3><div><p>È un esempio molto antico di crittografia simmetrica. Ogni lettera viene sostituita con quella che si trova alcuni posti più avanti nell'alfabeto, e la chiave è il numero di posti. Con la chiave 3, la A diventa D e la B diventa E. Per leggere il messaggio basta tornare indietro di 3 posti.</p></div></li>
+      <li class="passo"><h3>La formula</h3><div><p>Il messaggio originale si indica con M, la chiave con C e il messaggio cifrato con M'. La funzione F è il metodo usato per cifrare, quindi <code>M' = F(C, M)</code>. Per decifrare si usa la funzione inversa con la stessa chiave, cioè <code>M = F<sup>−1</sup>(C, M')</code>.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="cifrario giusto"><canvas aria-hidden="true"></canvas><output class="disco-n" aria-hidden="true">1</output><p class="c-da"></p><p class="c-a"></p></div></div>
+  </section>
+  <section class="slide larga" id="ascii" data-cap="crittografia" data-tinta="f" data-scena="ascii">
+    <div class="testo"><h2>Un esempio con il codice ASCII</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Ogni carattere è un numero</h3><div><p>Il computer rappresenta ogni carattere con un numero. Nel codice ASCII la lettera s corrisponde a 115, la lettera o a 111 e lo spazio a 32. La frase «sono un documento» diventa quindi una serie di 17 numeri.</p></div></li>
+      <li class="passo"><h3>Si aggiunge la chiave</h3><div><p>In questo esempio la chiave è 1. Per cifrare il messaggio si aggiunge 1 a ogni numero, quindi 115 diventa 116, 111 diventa 112 e 32 diventa 33.</p></div></li>
+      <li class="passo"><h3>Si ottiene il testo cifrato</h3><div><p>I nuovi numeri corrispondono ad altri caratteri e la frase diventa «tpop!vo!epdvnfoup». Per leggerla bisogna conoscere la chiave e togliere 1 a ogni numero.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="giusto"><table class="c-tab"></table></div></div>
+  </section>
+  <section class="slide sx" id="problemi" data-cap="crittografia" data-tinta="f" data-scena="chiavi">
+    <div class="testo"><h2>Vantaggi e limiti</h2>
+    <ol class="lista">
+      <li class="passo"><h3>È semplice e veloce</h3><div><p>La crittografia simmetrica è facile da realizzare e richiede pochi calcoli, quindi è veloce anche con messaggi molto lunghi.</p></div></li>
+      <li class="passo"><h3>Bisogna scambiarsi la chiave</h3><div><p>Il destinatario ha bisogno della chiave per leggere il messaggio. Se la chiave viene inviata su Internet, però, qualcuno potrebbe intercettarla. Mittente e destinatario devono quindi trovare un canale sicuro per scambiarsela, per esempio incontrandosi di persona.</p></div></li>
+      <li class="passo"><h3>Servono molte chiavi</h3><div><p>Ogni coppia di persone deve avere una chiave diversa. Con n utenti servono <code>n(n−1)/2</code> chiavi. Per 5 utenti ne bastano 10, ma per 100 utenti ne servono 4.950.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><canvas aria-hidden="true"></canvas><p class="conta-k" aria-hidden="true"><strong class="inciso">10</strong><span>chiavi segrete per 5 utenti</span></p></div>
+  </section>
+  <section class="slide dx" id="asimmetrica" data-cap="crittografia" data-tinta="f" data-scena="serratura">
+    <div class="testo"><h2>La crittografia asimmetrica</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Due chiavi per ogni utente</h3><div><p>Ogni utente ha due chiavi collegate tra loro. La chiave <b>pubblica</b> può essere conosciuta da tutti. La chiave <b>privata</b> deve essere conosciuta solo dal suo titolare. Partendo dalla chiave pubblica non è possibile ricavare quella privata.</p></div></li>
+      <li class="passo"><h3>La chiave pubblica si condivide</h3><div><p>La chiave pubblica viene messa in un registro che tutti possono consultare. Chi vuole scrivere a una persona prende da lì la sua chiave pubblica. In questo modo non serve più un canale sicuro per scambiarsi le chiavi.</p></div></li>
+      <li class="passo"><h3>Come si usano le due chiavi</h3><div><p>Un messaggio cifrato con la chiave pubblica si può decifrare solo con la chiave privata corrispondente. La chiave usata per cifrare non può essere usata per decifrare lo stesso messaggio.</p></div></li>
+      <li class="passo"><h3>Si può fare anche il contrario</h3><div><p>Un messaggio si può cifrare anche con la chiave privata. In questo caso si decifra con la chiave pubblica corrispondente. Tutti possono leggerlo e sono sicuri che l'ha scritto il titolare della chiave privata. Su questo principio si basa la firma digitale.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="serratura giusto"><div class="chiave pub"><svg viewBox="0 0 250 92"></svg><b>Chiave pubblica</b><span>possono averla tutti</span></div><div class="lucchetto"><svg viewBox="0 0 220 270" aria-hidden="true"><defs><linearGradient id="luc-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#41359c"/><stop offset=".5" stop-color="#1f1760"/><stop offset="1" stop-color="#120c3a"/></linearGradient></defs><g class="arco" fill="none"><path d="M60 125V84a50 50 0 0 1 100 0v84" stroke="#17133f" stroke-width="27"/><path d="M60 122V84a50 50 0 0 1 100 0v84" stroke="#b9b1ee" stroke-width="20"/><path d="M55 120V84a55 55 0 0 1 92-41" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".85"/></g><rect x="20" y="112" width="180" height="150" rx="28" fill="url(#luc-g)" stroke="#17133f" stroke-width="3"/><rect x="29" y="121" width="162" height="132" rx="20" fill="none" stroke="#fff" stroke-width="1.2" opacity=".38"/><path class="luc-r" fill="none" stroke="#cfc8ff" stroke-width=".7" opacity=".85"/><circle class="luc-b" cx="110" cy="190" r="31" fill="#fff"/><path d="M110 172a12 12 0 0 1 6 22.400l4.500 17.600h-21l4.500-17.600a12 12 0 0 1 6-22.400Z" fill="#17133f"/></svg></div><div class="chiave pri"><svg viewBox="0 0 250 92"></svg><b>Chiave privata</b><span>ce l'ha solo il titolare</span></div><p class="esito"></p></div></div>
+  </section>
+  <section class="slide sola" id="confronto" data-cap="crittografia" data-tinta="f">
+    <div class="testo"><h2>Le due tecniche a confronto</h2>
+    <div class="colonne">
+      <section class="passo"><h3>Simmetrica</h3><p><b>Vantaggi</b><br>È semplice e veloce.</p><p><b>Svantaggi</b><br>La chiave va scambiata su un canale sicuro e ne serve una per ogni coppia di utenti. Per 100 persone servono 4.950 chiavi.</p></section>
+      <section class="passo"><h3>Asimmetrica</h3><p><b>Vantaggi</b><br>La chiave pubblica si può condividere liberamente. Bastano due chiavi per ogni utente, quindi 200 chiavi per 100 persone.</p><p><b>Svantaggi</b><br>I calcoli sono più complessi, quindi è più lenta.</p></section>
+      <section class="passo"><h3>Usate insieme</h3><p>Spesso le due tecniche si usano insieme. Con la crittografia asimmetrica ci si scambia una chiave segreta. Poi con quella chiave si cifrano i messaggi usando la crittografia simmetrica, che è più veloce.</p></section>
+    </div></div>
+  </section>
+  <section class="slide sx" id="schemi" data-cap="crittografia" data-tinta="f" data-scena="teatro">
+    <div class="testo"><h2>Alice scrive a Bob</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Primo schema, messaggio riservato</h3><div><p>Alice cifra il messaggio con la chiave pubblica di Bob e glielo invia. Solo Bob può leggerlo, perché solo lui ha la chiave privata corrispondente. <em>Garantisce la riservatezza e la certezza del destinatario.</em></p></div></li>
+      <li class="passo"><h3>Secondo schema, messaggio firmato</h3><div><p>Alice cifra il messaggio con la propria chiave privata. Tutti possono decifrarlo con la chiave pubblica di Alice, e in questo modo sono sicuri che l'ha scritto lei. <em>Garantisce la certezza del mittente.</em></p></div></li>
+      <li class="passo"><h3>Terzo schema, firmato e riservato</h3><div><p>Alice cifra il messaggio prima con la propria chiave privata e poi con la chiave pubblica di Bob. Bob lo decifra prima con la propria chiave privata e poi con la chiave pubblica di Alice. <em>Garantisce la riservatezza e la certezza del mittente e del destinatario.</em></p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="teatro giusto"><div class="medaglia"><canvas aria-hidden="true"></canvas><b>Alice</b></div><div class="canale"><span>canale non sicuro</span></div><div class="medaglia"><canvas aria-hidden="true"></canvas><b>Bob</b></div><div class="corsia"><div class="capsula"></div></div><p class="teatro-t"></p></div></div>
+  </section>
+  <section class="slide sx carta" id="crittografia-carta" data-cap="crittografia" data-tinta="f" data-scena="carta" data-el="mrz">
+    <div class="testo"><h2>Da ricordare</h2>
+    <div class="passo"><ul class="punti"><li>Cifrare un messaggio significa renderlo illeggibile a chi non ha la chiave.</li><li>La crittografia simmetrica usa una sola chiave ed è più veloce.</li><li>La crittografia asimmetrica usa una chiave pubblica e una privata.</li></ul></div></div>
+    <div class="vista"><div class="posto-carta"></div></div>
+  </section>
+
+  <!-- Identità -->
+  <section class="slide apre centro" id="identita" data-cap="identita" data-tinta="g" data-scena="rosone">
+    <div class="testo"><h2>L'identità digitale</h2>
+    <div class="racconto">
+      <p class="passo">L'identità digitale è l'insieme delle risorse digitali associate in modo univoco a una persona. Serve a identificarla e a rappresentare la sua volontà quando svolge un'attività online. In pratica, permette a un sito di sapere chi sta usando il servizio.</p>
+    </div></div>
+    <div class="vista" aria-hidden="true"><canvas data-forma="6" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide sx" id="credenziali" data-cap="identita" data-tinta="g" data-scena="tagliando">
+    <div class="testo"><h2>Le due parti dell'identità</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Chi sei</h3><div><p>La prima parte indica la persona. Nel caso più semplice è il nome utente, chiamato anche username o ID. Non è un'informazione segreta.</p></div></li>
+      <li class="passo"><h3>Le credenziali</h3><div><p>La seconda parte è formata dalle credenziali, cioè dagli elementi che dimostrano l'identità. Nel caso più semplice si tratta della password, che deve restare segreta.</p></div></li>
+      <li class="passo"><h3>Servono tutte e due</h3><div><p>Il nome utente da solo non basta, perché chiunque potrebbe scriverlo. La password serve a confermare che la persona che sta entrando è davvero il proprietario dell'account.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="tagliando giusto"><div><h4>Chi sei</h4><p>username</p><output></output></div><div><h4>Le tue credenziali</h4><p>password</p><output></output></div><b class="timbro">Accesso consentito</b></div></div>
+  </section>
+  <section class="slide dx" id="a-che-cosa-serve" data-cap="identita" data-tinta="g" data-scena="incisione">
+    <div class="testo"><h2>A che cosa serve</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Accedere e firmare</h3><div><p>L'identità digitale si usa soprattutto per accedere a un sistema informatico e per firmare documenti digitali. Serve, per esempio, per entrare nel registro elettronico o per firmare un contratto online.</p></div></li>
+      <li class="passo"><h3>Un significato più ampio</h3><div><p>In un senso più ampio, l'identità digitale comprende tutte le informazioni presenti online su una persona, un ente o un marchio. Ne fanno parte, per esempio, le foto, i commenti e le recensioni.</p></div></li>
+      <li class="passo"><h3>Può essere complessa</h3><div><p>Una persona può avere molte credenziali, diverse per ogni servizio. Per questo un'identità digitale completa può essere complessa quasi quanto quella reale. Ha conseguenze sia tecniche sia legali.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><canvas data-giri="porta penna|persona palazzo marchio|persona" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide sx" id="quanta" data-cap="identita" data-tinta="g" data-scena="modulo">
+    <div class="testo"><h2>Quante informazioni servono?</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Per leggere un articolo</h3><div><p>Per leggere un articolo non serve dire chi siamo. Se un sito chiede molti dati personali solo per mostrare una pagina, sta chiedendo più del necessario.</p></div></li>
+      <li class="passo"><h3>Per scrivere in un forum</h3><div><p>Di solito bastano un nome utente, una password e un indirizzo email. Il gestore deve riconoscere l'utente quando torna, ma non ha bisogno di sapere dove abita.</p></div></li>
+      <li class="passo"><h3>Per comprare online</h3><div><p>Servono anche il nome, l'indirizzo e un metodo di pagamento, altrimenti il negozio non può spedire il prodotto. Altre informazioni, come lo stato di salute, non sono necessarie.</p></div></li>
+      <li class="passo"><h3>Per firmare un contratto</h3><div><p>Servono dati completi e verificati, come il codice fiscale, un documento e la firma digitale. In generale, più l'operazione è importante, più informazioni sono necessarie. Quelle che non servono devono restare private.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="modulo giusto"></div></div>
+  </section>
+  <section class="slide dx" id="anonimato" data-cap="identita" data-tinta="g" data-scena="lenticolare">
+    <div class="testo"><h2>Dall'anonimato al nome vero</h2>
+    <ol class="lista">
+      <li class="passo"><h3>In passato</h3><div><p>L'identità online era separata da quella reale e molte persone usavano le piattaforme sociali in modo anonimo. Una battuta famosa diceva «On the Internet, nobody knows you're a dog», cioè «Su Internet nessuno sa che sei un cane». Significa che dietro uno schermo poteva esserci chiunque.</p></div></li>
+      <li class="passo"><h3>Oggi</h3><div><p>Piattaforme come Facebook e Google collegano sempre di più l'identità online a quella reale. I profili considerati falsi vengono rimossi. Le attività svolte su siti diversi possono essere unite in un solo profilo, che descrive la persona in modo molto completo.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="lenticolare giusto"><canvas aria-hidden="true"></canvas><canvas aria-hidden="true"></canvas><div class="len-nomi"><b></b><span></span></div></div></div>
+  </section>
+  <section class="slide sx" id="tante-identita" data-cap="identita" data-tinta="g" data-scena="maschere" data-modo="tante">
+    <div class="testo"><h2>Avere più identità online</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Secondo alcuni è positivo</h3><div><p>Alcuni pensano che avere più identità online aiuti a conoscersi meglio. Una persona può interpretare un personaggio o mostrare lati diversi del proprio carattere senza paura di essere giudicata.</p></div></li>
+      <li class="passo"><h3>Secondo altri è negativo</h3><div><p>Altri pensano che queste esperienze diano un'immagine sbagliata della realtà e di sé stessi. Secondo loro, in alcuni casi potrebbero portare anche a disturbi psichici.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><canvas aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide dx" id="nome-vero" data-cap="identita" data-tinta="g" data-scena="maschere" data-modo="una">
+    <div class="testo"><h2>Usare il proprio nome vero</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Chi è favorevole</h3><div><p>Alcuni pensano che obbligare le persone a usare il proprio nome renda la Rete più sicura. Sarebbe anche un modo per difendersi dai predatori online, cioè da chi cerca le proprie vittime nascondendosi dietro un profilo falso.</p></div></li>
+      <li class="passo"><h3>Chi è contrario</h3><div><p>Altri vedono questo obbligo come una violazione della privacy e della libertà. Se tutte le attività sono collegate al nome vero, chi gestisce la piattaforma può sapere moltissime cose su ogni persona.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><canvas aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide apre destra" id="autenticazione" data-cap="identita" data-tinta="g" data-scena="rosone">
+    <div class="testo"><h2>Autenticazione</h2>
+    <div class="racconto">
+      <p class="passo">L'autenticazione è il controllo che verifica se una persona è davvero chi dice di essere. Quando inseriamo la password, per esempio, dimostriamo di essere i proprietari dell'account. Gli elementi usati per questa verifica si chiamano fattori.</p>
+    </div></div>
+    <div class="vista" aria-hidden="true"><canvas data-forma="7" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide sx" id="fattori" data-cap="identita" data-tinta="g" data-scena="fattori">
+    <div class="testo"><h2>I tre fattori</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Qualcosa che sai</h3><div><p>È un'informazione che l'utente conosce, come una password o un PIN. Usare solo questo fattore è semplice ma poco sicuro, perché qualcuno potrebbe scoprire o indovinare la password.</p></div></li>
+      <li class="passo"><h3>Qualcosa che hai</h3><div><p>È un oggetto che l'utente possiede, come una tessera magnetica, una smart card o un dispositivo che genera codici validi una sola volta. Chi conosce la password non può entrare se non ha anche l'oggetto.</p></div></li>
+      <li class="passo"><h3>Qualcosa che sei</h3><div><p>È una caratteristica fisica della persona, come l'impronta digitale, l'iride, la voce o il volto. Queste informazioni si chiamano biometriche. Vanno protette con molta attenzione, perché non si possono cambiare come una password.</p></div></li>
+      <li class="passo"><h3>Più fattori insieme</h3><div><p>L'autenticazione a più fattori combina elementi di tipo diverso, per esempio una password e un'impronta digitale. È più sicura, perché chi ruba la password deve superare anche un altro controllo. Due password, invece, contano come un solo fattore.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="fattori giusto"><div class="f-riga f-testa"><span></span><div><canvas data-segno="tu"></canvas><b>Tu</b></div><div><canvas data-segno="ladro"></canvas><b>Un ladro</b></div></div><div class="f-riga f-prova"><div class="f-nome"><canvas data-segno="password"></canvas><b>Password</b><span>qualcosa che sai</span></div><i class="f-s"></i><i class="f-s"></i></div><div class="f-riga f-prova"><div class="f-nome"><canvas data-segno="telefono"></canvas><b>Telefono</b><span>qualcosa che hai</span></div><i class="f-s"></i><i class="f-s"></i></div><div class="f-riga f-prova"><div class="f-nome"><canvas data-segno="impronta"></canvas><b>Impronta</b><span>qualcosa che sei</span></div><i class="f-s"></i><i class="f-s"></i></div><div class="f-riga f-fine"><b>Accesso</b><em>Entri</em><em>Entra</em></div><p class="esito"></p></div></div>
+  </section>
+  <section class="slide dx" id="oggetti" data-cap="identita" data-tinta="g" data-scena="incisione">
+    <div class="testo"><h2>Gli oggetti per autenticarsi</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Token USB</h3><div><p>È una chiavetta che contiene le credenziali dell'utente e a volte anche il programma per la firma digitale. Per accedere bisogna collegarla al computer.</p></div></li>
+      <li class="passo"><h3>Smart card</h3><div><p>È una tessera con un chip, da inserire in un lettore. Il chip conserva la chiave privata e la usa al proprio interno, senza trasferirla al computer.</p></div></li>
+      <li class="passo"><h3>OTP con display</h3><div><p>OTP significa One-Time Password, cioè password valida una sola volta. Questo piccolo dispositivo mostra sullo schermo un codice da copiare. Dopo l'uso il codice non vale più.</p></div></li>
+      <li class="passo"><h3>OTP USB</h3><div><p>Funziona come l'OTP con display, ma si collega al computer e inserisce il codice da solo. L'utente quindi non deve copiarlo a mano.</p></div></li>
+      <li class="passo"><h3>OTP sul telefono</h3><div><p>Il codice arriva con un messaggio oppure viene generato da un'applicazione. È uno dei metodi più comuni, perché quasi tutti hanno sempre con sé il telefono.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><canvas data-giri="chiavetta|tesserino|generatore|otpusb|cellulare" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide sx" id="combinazioni" data-cap="identita" data-tinta="g" data-scena="rulli">
+    <div class="testo"><h2>Quanto è sicura una password?</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Otto lettere minuscole</h3><div><p>Un programma può cercare di indovinare una password provando tutte le combinazioni. Con otto lettere minuscole le combinazioni sono circa 209 miliardi. Sembrano molte, ma un computer potente può provarle in poco tempo.</p></div></li>
+      <li class="passo"><h3>Usare caratteri diversi</h3><div><p>Se si usano anche maiuscole, numeri e simboli, per ogni posizione ci sono 95 caratteri possibili invece di 26. A parità di lunghezza, le combinazioni diventano circa 32.000 volte più numerose.</p></div></li>
+      <li class="passo"><h3>Usare più caratteri</h3><div><p>Allungare la password è ancora più efficace, perché ogni carattere in più moltiplica il numero di combinazioni. Una frase lunga e facile da ricordare può essere più sicura di una parola corta con qualche simbolo.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="contatore giusto"><p class="p-lab">Esempio di password</p><div class="p-caselle"></div><ul class="p-tipi"><li><b>26</b> minuscole</li><li><b>26</b> maiuscole</li><li><b>10</b> numeri</li><li><b>33</b> simboli</li></ul><div class="p-num"><div class="rulli"></div><p></p></div><div class="p-barra"><i></i><span>Facile da indovinare</span><span>Difficile da indovinare</span></div></div></div>
+  </section>
+  <section class="slide sx" id="pubblica-amministrazione" data-cap="identita" data-tinta="g" data-scena="incisione">
+    <div class="testo"><h2>Accedere ai servizi pubblici</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Le due carte</h3><div><p>Il Codice dell'Amministrazione Digitale prevede due strumenti per accedere ai servizi pubblici online. Sono la <b>carta d'identità elettronica</b> e la <b>Carta nazionale dei servizi</b>, due tessere con un chip che permette di riconoscere il cittadino.</p></div></li>
+      <li class="passo"><h3>Altri strumenti</h3><div><p>L'articolo 64 dello stesso codice permette alle pubbliche amministrazioni di accettare anche altri strumenti, se consentono di individuare chi richiede il servizio. L'articolo è stato modificato più volte e il testo aggiornato si trova su <a href="https://www.normattiva.it">Normattiva</a>.</p></div></li>
+      <li class="passo"><h3>L'arrivo di SPID</h3><div><p>Dal 15 marzo 2016 è attivo SPID, che permette di accedere ai servizi online della Pubblica Amministrazione con le stesse credenziali. Possono usarlo anche le aziende private per i propri siti.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><canvas data-giri="tessera|codice|sigillo" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide sx carta" id="identita-carta" data-cap="identita" data-tinta="g" data-scena="carta" data-el="ologramma">
+    <div class="testo"><h2>Da ricordare</h2>
+    <div class="passo"><ul class="punti"><li>L'identità digitale è formata da chi siamo e dalle credenziali che lo dimostrano.</li><li>I tre fattori sono qualcosa che sai, qualcosa che hai e qualcosa che sei.</li><li>Usare più fattori insieme è più sicuro che usare solo la password.</li></ul></div></div>
+    <div class="vista"><div class="posto-carta"></div></div>
+  </section>
+
+  <!-- SPID -->
+  <section class="slide apre" id="spid" data-cap="spid" data-tinta="h" data-scena="rosone">
+    <div class="testo"><h2>Che cos'è SPID</h2>
+    <div class="racconto">
+      <p class="passo">SPID significa Sistema Pubblico di Identità Digitale. Permette a cittadini e imprese di accedere ai servizi online pubblici e privati con un'unica identità digitale. Si può usare da computer, smartphone e tablet.</p>
+    </div></div>
+    <div class="vista" aria-hidden="true"><canvas data-forma="8" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide dx" id="prima-e-dopo" data-cap="spid" data-tinta="h" data-scena="pila">
+    <div class="testo"><h2>Prima e dopo SPID</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Prima di SPID</h3><div><p>Ogni servizio online della Pubblica Amministrazione aveva le proprie credenziali. Servivano accessi diversi per l'INPS, la sanità, il bollo auto, le tasse sulla casa e la scuola. Ricordare tutti i codici e tutte le password era complicato.</p></div></li>
+      <li class="passo"><h3>Con SPID</h3><div><p>Le stesse credenziali valgono per tutti questi servizi. L'utente non deve più ricordare tante password diverse e accede sempre nello stesso modo.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="pila"><canvas aria-hidden="true"></canvas><div class="pila-servizi" aria-hidden="true"></div><div class="pila-carte" aria-hidden="true"></div><b class="unico" aria-hidden="true">una sola identità</b></div></div>
+  </section>
+  <section class="slide sx" id="vantaggi" data-cap="spid" data-tinta="h" data-scena="vantaggi">
+    <div class="testo"><h2>I vantaggi di SPID</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Per i cittadini</h3><div><p>I cittadini usano un solo accesso per tutti i servizi, quindi è più facile utilizzarli online. I loro dati sono protetti, perché non esiste una banca dati centrale e non è prevista la profilazione, cioè la raccolta di informazioni sulle abitudini degli utenti.</p></div></li>
+      <li class="passo"><h3>Per la Pubblica Amministrazione</h3><div><p>Gli uffici possono offrire servizi più accessibili e sicuri. Inoltre non devono più gestire le password degli utenti e risparmiano i costi necessari per conservare quei dati.</p></div></li>
+      <li class="passo"><h3>Per le imprese</h3><div><p>SPID aiuta lo sviluppo dell'e&#8209;commerce e di nuovi servizi online. Un'azienda può usarlo per riconoscere i clienti, senza dover creare e proteggere un proprio sistema di accesso.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="vant giusto"><i class="v-luce"></i><div class="v-riga v-testa"><span></span><div><canvas data-segno="cittadini"></canvas><b>Cittadini</b></div><div><canvas data-segno="pa"></canvas><b>PA</b></div><div><canvas data-segno="imprese"></canvas><b>Imprese</b></div></div><div class="v-riga"><b>Semplificazione</b><i class="si"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></i><i class="si"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></i><i class="si"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></i></div><div class="v-riga"><b>Sicurezza dei dati</b><i class="si"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></i><i class="si"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></i><i></i></div><div class="v-riga"><b>Risparmio</b><i></i><i class="si"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></i><i class="si"><svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></i></div></div></div>
+  </section>
+  <section class="slide dx" id="livelli" data-cap="spid" data-tinta="h" data-scena="telefono">
+    <div class="testo"><h2>I tre livelli di sicurezza</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Primo livello</h3><div><p>Si accede con il nome utente e la password scelti dall'utente. È il livello più semplice e si usa per i servizi meno delicati.</p></div></li>
+      <li class="passo"><h3>Secondo livello</h3><div><p>Oltre al nome utente e alla password serve un codice OTP, valido una sola volta. Il codice viene generato al momento dell'accesso e arriva all'utente, per esempio sul telefono.</p></div></li>
+      <li class="passo"><h3>Terzo livello</h3><div><p>Oltre al nome utente e alla password serve un dispositivo fisico, per esempio una smart card. È il livello più sicuro e si usa per i servizi che richiedono maggiore protezione.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><div class="tel grande giusto"><div class="tel-cima"><span>Servizio online</span><span class="acc-l">livello 1</span></div><div class="acc"><p class="avviso-otp"><b>Messaggio</b>Il tuo codice è 482 913</p><h4>Entra nel servizio</h4><div class="acc-c"><i>Nome utente</i><b></b></div><div class="acc-c"><i>Password</i><b></b></div><div class="acc-o"><i>Codice usa e getta</i><div><b></b><b></b><b></b><b></b><b></b><b></b></div></div><div class="acc-d"><i>Dispositivo di accesso</i><div><span></span><span></span></div></div><p class="acc-ok">Accesso consentito</p></div></div></div>
+  </section>
+  <section class="slide sx" id="gestori" data-cap="spid" data-tinta="h" data-scena="incisione">
+    <div class="testo"><h2>Domande frequenti su SPID</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Chi fornisce SPID?</h3><div><p>Lo forniscono i gestori di identità digitale, cioè società accreditate da AgID, l'Agenzia per l'Italia Digitale. Tra i primi gestori ci sono stati Infocert, Poste, Sielte e Tim. L'elenco aggiornato si trova sul <a href="https://www.agid.gov.it/it/piattaforme/spid">sito di AgID</a>.</p></div></li>
+      <li class="passo"><h3>Ci sono differenze tra i gestori?</h3><div><p>Tutti i gestori devono rispettare le regole stabilite da AgID. L'identità fornita da uno qualsiasi di loro permette di accedere a tutti i servizi, quindi ognuno può scegliere il gestore che preferisce.</p></div></li>
+      <li class="passo"><h3>Perché ci sono tre livelli?</h3><div><p>Non tutti i servizi hanno bisogno della stessa protezione. Per consultare un'informazione può bastare la password, mentre per le operazioni più delicate serve un controllo in più.</p></div></li>
+      <li class="passo"><h3>I dati personali sono al sicuro?</h3><div><p>Sì. I dati degli utenti non vengono usati per la profilazione e ogni servizio riceve solo le informazioni necessarie per riconoscere la persona.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><canvas data-giri="palazzo|bilancia|scala|scudo" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide dx" id="riconoscimento" data-cap="spid" data-tinta="h" data-scena="incisione">
+    <div class="testo"><h2>Come si ottiene SPID</h2>
+    <ol class="lista">
+      <li class="passo"><h3>Di persona</h3><div><p>Prima di rilasciare SPID, il gestore deve verificare l'identità di chi lo richiede. Può farlo in diversi modi. Il primo è l'incontro di persona, in cui si mostra un documento d'identità e si compila il modulo di adesione.</p></div></li>
+      <li class="passo"><h3>Con un documento elettronico</h3><div><p>Il riconoscimento può avvenire anche online, usando un documento come la carta d'identità elettronica o la Carta nazionale dei servizi.</p></div></li>
+      <li class="passo"><h3>Con una firma digitale</h3><div><p>Chi ha già una firma digitale, o un'altra firma elettronica qualificata, può usarla per firmare il modulo di adesione. Al modulo va allegato un documento d'identità.</p></div></li>
+      <li class="passo"><h3>Dopo il riconoscimento</h3><div><p>Quando la verifica è completata, SPID si può usare per accedere ai servizi della Pubblica Amministrazione e a quelli delle aziende private che lo accettano.</p></div></li>
+    </ol></div>
+    <div class="vista" aria-hidden="true"><canvas data-giri="documento|tessera|penna|chiave" aria-hidden="true"></canvas></div>
+  </section>
+  <section class="slide sx carta" id="spid-carta" data-cap="spid" data-tinta="h" data-scena="carta" data-el="chip">
+    <div class="testo"><h2>Da ricordare</h2>
+    <div class="passo"><ul class="punti"><li>SPID permette di accedere a molti servizi con un'unica identità digitale.</li><li>I livelli di sicurezza sono tre e si usano in base all'importanza del servizio.</li><li>SPID viene rilasciato da gestori accreditati da AgID.</li></ul></div></div>
+    <div class="vista"><div class="posto-carta"></div></div>
+  </section>
+  <section class="slide sx notte" id="esame" data-cap="esame" data-tinta="n" data-scena="esame">
+    <div class="testo"><h2>Mettiti alla prova</h2>
+    <div class="esame-c"><div class="tacche" aria-hidden="true"></div><h3 class="q-d" tabindex="-1"></h3><div class="risposte"></div><p class="esito" aria-live="polite"></p><button class="btn pieno" hidden>Avanti</button></div></div>
+    <div class="vista" aria-hidden="true"><div class="posto-carta"></div></div>
+  </section>
+</main>
+
+<footer class="piede">
+  <p class="conto"><span id="q-ora">1</span> / <span id="q-tot"></span></p>
+  <div id="tacchine" aria-hidden="true"></div>
+  <div class="frecce"><button id="indietro" aria-label="Passaggio precedente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button><button id="avanti" aria-label="Passaggio successivo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+  <i id="filo" aria-hidden="true"></i>
+</footer>
+<div id="scorri" aria-hidden="true"><b></b><span></span></div>
+<p id="voce" class="solo-voce" role="status"></p>
+<script src="js/busti.js"></script>
+<script src="js/base.js"></script>
+<script src="js/carta.js"></script>
+<script src="js/incisioni.js"></script>
+<script src="js/capitoli.js"></script>
+<script src="js/crittografia.js"></script>
+<script src="js/identita.js"></script>
+<script src="js/regia.js"></script>
+</body>
+</html>
